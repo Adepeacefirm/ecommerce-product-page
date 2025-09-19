@@ -38,21 +38,21 @@ const Hero = () => {
   };
 
   return (
-    <main className="relative md:flex md:w-[80%] md:mx-auto md:items-center md:mb-20">
-      <section className="relative md:w-[50%]">
+    <main className="relative lg:flex lg:w-[80%] lg:mx-auto lg:items-center lg:mb-20">
+      <section className="relative lg:w-[50%]">
         <img
           onClick={() => setIsOpen(true)}
-          className="w-full h-56 sm:h-80 md:h-96 sm:w-[80%] mx-auto sm:mt-15 object-cover sm:object-fill md:rounded-xl cursor-pointer"
+          className="w-full h-56 sm:h-80 lg:h-96 sm:w-[80%] mx-auto sm:mt-15 object-cover sm:object-fill lg:rounded-xl cursor-pointer"
           src={images[current]}
           alt="carusel"
         />
         <button
-          className="absolute left-2 sm:left-20 top-1/2 -translate-y-1/2 bg-white text-black p-2 w-8 rounded-full flex justify-center md:hidden"
+          className="absolute left-2 sm:left-20 top-1/2 -translate-y-1/2 bg-white text-black p-2 w-8 rounded-full flex justify-center lg:hidden"
           onClick={prevSlide}
         >
           <img className="w-2/3" src={assets.icon_previous} alt="" />
         </button>
-        <div className=" hidden md:flex justify-center gap-4 mt-6">
+        <div className=" hidden lg:flex justify-center gap-4 mt-6">
           {images.map((img, index) => (
             <button
               key={index}
@@ -70,15 +70,15 @@ const Hero = () => {
           ))}
         </div>
         <button
-          className="absolute right-2 sm:right-20 top-1/2 -translate-y-1/2 bg-white text-black p-2 w-8 rounded-full flex justify-center md:hidden"
+          className="absolute right-2 sm:right-20 top-1/2 -translate-y-1/2 bg-white text-black p-2 w-8 rounded-full flex justify-center lg:hidden"
           onClick={nextSlide}
         >
           <img className="w-2/3" src={assets.icon_next} alt="" />
         </button>
       </section>
-      <section className="w-[80%] mx-auto md:w-[40%] md:p-5">
+      <section className="w-[80%] mx-auto lg:w-[40%] lg:p-5">
         <p className="text-xs my-5 text-[#69707D]">SNEAKER COMPANY</p>
-        <h1 className="font-bold text-2xl text-[#1D2026] md:text-4xl">
+        <h1 className="font-bold text-2xl text-[#1D2026] sm:text-4xl">
           Fall Limited Edition Sneakers
         </h1>
         <p className="text-sm my-3 leading-5 text-[#69707D]">
@@ -97,7 +97,7 @@ const Hero = () => {
             $250.00
           </p>
         </div>
-        <div className="flex gap-5 flex-col sm:flex-row sm:items-stretch sm:justify-between sm:mb-15 md:mb-0">
+        <div className="flex gap-5 flex-col sm:flex-row sm:items-stretch sm:justify-between sm:mb-15 lg:mb-0">
           <div className="w-full flex justify-between items-center gap-5">
             <button onClick={decreaseQty}>
               <img src={assets.icon_minus} alt="Icon Minus" />
@@ -122,13 +122,13 @@ const Hero = () => {
       </section>
       {showCart ? (
         cart.length === 0 ? (
-          <div className="w-[90%] sm:w-[40%] md:w-[35%] mx-auto p-5 shadow-[0_0_5px_rgba(0,0,0,0.2)] absolute top-1 left-5 sm:-right-65 md:-top-5 md:-right-200 bg-white rounded-md">
+          <div className="w-[90%] sm:w-[40%] lg:w-[35%] mx-auto p-5 shadow-[0_0_5px_rgba(0,0,0,0.2)] absolute top-1 left-5 sm:-right-65 lg:-top-5 lg:-right-200 bg-white rounded-md">
             <header className="font-bold">Cart</header>
             <div className="mt-2 mb-7 h-[2px] bg-[#E4E9F2]"></div>
             <p className="text-center py-5">Your cart is empty</p>
           </div>
         ) : (
-          <div className="w-[90%] sm:w-[50%] md:w-[35%] mx-auto p-5 shadow-[0_0_5px_rgba(0,0,0,0.2)] absolute top-1 left-5 sm:-right-65 md:-top-5 md:-right-200 bg-white rounded-md">
+          <div className="w-[90%] sm:w-[50%] lg:w-[35%] mx-auto p-5 shadow-[0_0_5px_rgba(0,0,0,0.2)] absolute top-1 left-5 sm:-right-65 lg:-top-5 lg:-right-200 bg-white rounded-md">
             <header className="font-bold">Cart</header>
             <div className="mt-2 mb-7 h-[2px] bg-[#E4E9F2]"></div>
             <div>
@@ -159,7 +159,7 @@ const Hero = () => {
         <div></div>
       )}
       {isOpen && (
-        <div className=" hidden md:flex fixed inset-0 bg-black/90 items-center justify-center z-50">
+        <div className=" hidden lg:flex fixed inset-0 bg-black/90 items-center justify-center z-50">
           <div className="relative w-[60%]">
             {/* Close button */}
             <button

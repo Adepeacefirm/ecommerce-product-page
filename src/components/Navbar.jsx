@@ -37,12 +37,12 @@ const Navbar = () => {
             onClick={() => {
               setShowMenu(true);
             }}
-            className="w-[10%] md:hidden"
+            className="w-[10%] lg:hidden"
             src={assets.icon_menu}
             alt="icon menu"
           />
           <img className="w-[90%]" src={assets.logo} alt="Logo" />
-          <nav className="py-5 px-8 bg-white hidden md:flex gap-7 text-[#69707D]">
+          <nav className="py-5 px-8 bg-white hidden lg:flex gap-7 text-[#69707D]">
             <NavLink> Collections </NavLink>
             <NavLink> Men </NavLink>
             <NavLink> Women </NavLink>
